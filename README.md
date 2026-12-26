@@ -14,9 +14,10 @@ I'm **Karn**, an independent developer building desktop software, web interfaces
 
 ### Selected work
 
-<a href="https://github.com/Lumin0usX/nuvel-studio"><img src="assets/nuvel.svg" width="100%" alt="NÜVEL Studio — a desktop media downloader built with Rust. View repository." /></a>
-
-<a href="https://github.com/Lumin0usX/SHf-Nuvelmanager"><img src="assets/shf.svg" width="100%" alt="SHf Spawner — an in-game control panel for SILENT HILL f. View repository." /></a>
+| Project | Description |
+| :--- | :--- |
+| [**NÜVEL Studio ↗**](https://github.com/Lumin0usX/nuvel-studio) | Desktop media downloader · Rust |
+| [**SHf Spawner ↗**](https://github.com/Lumin0usX/SHf-Nuvelmanager) | In-game control panel for SILENT HILL f · Lua / Python |
 
 <br />
 
