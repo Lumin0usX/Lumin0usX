@@ -23,7 +23,7 @@ I'm **Karn**, an independent developer building desktop software, web interfaces
 
 ### Languages & tools
 
-<img src="https://skillicons.dev/icons?i=rust,js,html,css,python,lua,git&amp;theme=dark" alt="Rust, JavaScript, HTML, CSS, Python, Lua and Git" />
+<img src="https://skillicons.dev/icons?i=rust,js,html,css,lua,git&amp;theme=dark" alt="Rust, JavaScript, HTML, CSS, Lua and Git" />
 
 <br /><br />
 
