@@ -1,25 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Lumin0usX — software, interfaces and game tools">
-<defs>
- <radialGradient id="glow"><stop stop-color="#4678db" stop-opacity=".25"/><stop offset="1" stop-color="#080c14" stop-opacity="0"/></radialGradient>
- <linearGradient id="line" x2="1" y2="1"><stop stop-color="#d9e8ff"/><stop offset=".5" stop-color="#729bf0"/><stop offset="1" stop-color="#23395a"/></linearGradient>
- <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#a0b8dc" stroke-opacity=".045"/></pattern>
-</defs>
-<rect width="1280" height="440" rx="18" fill="#080c14"/>
-<rect width="1280" height="440" rx="18" fill="url(#grid)"/>
-<ellipse cx="1040" cy="210" rx="430" ry="330" fill="url(#glow)"/>
-<g fill="none" stroke="url(#line)">
- <path d="M1004 61 1156 149 1156 291 1004 379 852 291 852 149Z" opacity=".35"/>
- <path d="M1004 111 1113 174 1113 266 1004 329 895 266 895 174Z" opacity=".6"/>
- <path d="M1004 61V379M852 149 1156 291M852 291 1156 149" opacity=".14"/>
- <path d="M953 164V270H1021M1038 164 1094 270M1094 164 1038 270" stroke-width="5"/>
-</g>
-<circle cx="1156" cy="149" r="4" fill="#a3c2ff"/>
-<circle cx="852" cy="291" r="3" fill="#719def"/>
-<g font-family="Segoe UI,Arial,sans-serif">
- <text x="64" y="71" fill="#8da8cf" font-size="12" letter-spacing="4">INDEPENDENT DEVELOPER</text>
- <text x="59" y="210" fill="#f1f5fc" font-size="91" font-weight="650" letter-spacing="-5">Lumin0usX<tspan fill="#84aaff">.</tspan></text>
- <text x="64" y="263" fill="#a1aec1" font-size="21">Thoughtful software. Carefully crafted interfaces.</text>
- <path d="M64 309H670" stroke="#263347"/>
- <text x="64" y="353" fill="#cad5e5" font-size="13" letter-spacing="2">SOFTWARE / WEB / GAME TOOLS</text>
- <text x="64" y="393" fill="#60738f" font-size="11" letter-spacing="2">LUMIN0USX — SELECTED WORK &amp; EXPERIMENTS</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220" role="img" aria-label="Lumin0usX — software, web and game tools">
+<defs><radialGradient id="g"><stop stop-color="#487ddb" stop-opacity=".22"/><stop offset="1" stop-color="#080c14" stop-opacity="0"/></radialGradient><linearGradient id="s"><stop stop-color="#d9e8ff"/><stop offset="1" stop-color="#628ad0"/></linearGradient><pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a0b8dc" stroke-opacity=".04"/></pattern></defs>
+<rect width="1280" height="220" rx="16" fill="#080c14"/><rect width="1280" height="220" rx="16" fill="url(#p)"/><ellipse cx="1070" cy="110" rx="310" ry="210" fill="url(#g)"/>
+<g fill="none" stroke="url(#s)"><path d="M1080 25 1154 68V152L1080 195 1006 152V68Z" opacity=".3"/><path d="M1080 48 1134 79V141L1080 172 1026 141V79Z" opacity=".5"/><path d="M1051 77V141H1085M1095 77 1121 141M1121 77 1095 141" stroke-width="3"/></g><circle cx="1154" cy="68" r="3" fill="#9fc1ff"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="43" fill="#8da8cf" font-size="11" letter-spacing="3">INDEPENDENT DEVELOPER</text><text x="44" y="126" fill="#f1f5fc" font-size="72" font-weight="650" letter-spacing="-3">Lumin0usX<tspan fill="#84aaff">.</tspan></text><text x="48" y="172" fill="#a1aec1" font-size="17" letter-spacing="1">SOFTWARE / WEB / GAME TOOLS</text></g></svg>
