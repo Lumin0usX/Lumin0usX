@@ -23,7 +23,23 @@ I'm **Karn**, an independent developer building desktop software, web interfaces
 
 ### Languages & tools
 
-<img src="https://skillicons.dev/icons?i=rust,js,html,css,lua,git&amp;theme=dark" alt="Rust, JavaScript, HTML, CSS, Lua and Git" />
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=rust,js,c,go,lua&amp;theme=dark" alt="Rust, JavaScript, C, Go and Lua / Luau" />
+
+<sub>Rust · JavaScript · C · Go · Lua / Luau</sub>
+
+**Frameworks & backend**
+
+<img src="https://skillicons.dev/icons?i=electron,postgres,supabase,workers&amp;theme=dark" alt="Electron, PostgreSQL, Supabase and Cloudflare Workers" />
+
+<sub>Electron · PostgreSQL · Supabase · Cloudflare Workers</sub>
+
+**Development & creative tools**
+
+<img src="https://skillicons.dev/icons?i=githubactions,linux,bash,unreal,blender&amp;theme=dark" alt="GitHub Actions, Linux, Bash, Unreal Engine and Blender" />
+
+<sub>GitHub Actions · Linux / Bash · Unreal Engine · Blender</sub>
 
 <br /><br />
 
